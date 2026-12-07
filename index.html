@@ -10,10 +10,10 @@
         body { font-family: 'Inter', sans-serif; }
     </style>
 </head>
-<body class="bg-amber-50/40 text-stone-800 antialiased">
+<body class="bg-amber-50/40 text-stone-800 antialiased"  style="background-image: url('imgs/formigueiro.jpg'); background-repeat: repeat-y; background-size: cover; background-position: top center;">
 
     <!-- Navbar -->
-    <nav class="sticky top-0 z-50 bg-stone-900/95 backdrop-blur text-amber-50 shadow-md">
+    <nav class="sticky top-0 z-50 bg-amber-700/95 backdrop-blur text-amber-50 shadow-md">
         <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between">
             <a href="#" class="flex items-center gap-2 font-extrabold text-lg tracking-tight text-amber-400">
                 <span>🐜</span> O Formigueiro Ágil
@@ -130,9 +130,7 @@
         </section>
 
         <!-- 3. Descrição das Atividades -->
-        
 
-        <!-- 4. Descrição das 7 Atividades (Novo Design em Túneis/Câmaras) -->
         <section id="atividades" class="relative">
             <div class="text-center max-w-2xl mx-auto mb-12">
                 <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-1 rounded-full border border-amber-200">
@@ -239,64 +237,218 @@
             </div>
         </section>
 
-        <!-- 4. Tabela de Artefatos -->
-        <section id="artefatos">
+        <!-- 4. Tabela de Artefatos (Estilo Painel da Colônia) -->
+        <section id="artefatos" class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-amber-200/60">
             <div class="text-center max-w-2xl mx-auto mb-10">
-                <h2 class="text-3xl font-bold text-stone-900">Produtos de Trabalho (Artefatos)</h2>
-                <p class="text-stone-600 mt-2">Entregáveis concretos produzidos em cada etapa e sua correspondência biológica na colônia.</p>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full border border-amber-200">
+                    Repositório da Colônia
+                </span>
+                <h2 class="text-3xl font-bold text-stone-900 mt-3">Produtos de Trabalho (Artefatos)</h2>
+                <p class="text-stone-600 mt-2">Os entregáveis formais produzidos em cada etapa do processo e sua correspondência biológica na organização das formigas.</p>
             </div>
 
-            <div class="overflow-x-auto bg-white rounded-2xl shadow-sm border border-stone-200">
+            <div class="overflow-x-auto rounded-2xl border border-amber-200/80 shadow-sm">
                 <table class="w-full text-left border-collapse">
                     <thead>
-                        <tr class="bg-stone-900 text-amber-50 text-sm">
-                            <th class="py-4 px-6 font-semibold">Atividade</th>
-                            <th class="py-4 px-6 font-semibold">Artefatos Produzidos</th>
-                            <th class="py-4 px-6 font-semibold">Analogia com a Colônia</th>
+                        <tr class="bg-amber-900 text-amber-100 text-sm tracking-wide">
+                            <th class="py-4 px-6 font-bold">Atividade / Etapa</th>
+                            <th class="py-4 px-6 font-bold">Artefatos Produzidos</th>
+                            <th class="py-4 px-6 font-bold">Analogia com a Colônia</th>
                         </tr>
                     </thead>
-                    <tbody class="divide-y divide-stone-200 text-sm">
-                        <tr class="hover:bg-amber-50/50">
-                            <td class="py-4 px-6 font-semibold text-stone-900">1. Definição da visão</td>
-                            <td class="py-4 px-6 text-stone-700">Documento de visão do produto, objetivos e escopo inicial.</td>
-                            <td class="py-4 px-6 text-stone-600"><strong>Diretrizes da Rainha:</strong> propósito e destino que a colônia deve alcançar.</td>
+                    <tbody class="divide-y divide-amber-100 text-sm bg-amber-50/20">
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900 flex items-center gap-2">
+                                <!-- <span class="w-2.5 h-2.5 rounded-full bg-amber-600"></span> -->
+                                1. Definição da visão do produto
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">
+                                <span class="inline-block bg-white border border-amber-300/60 px-2.5 py-1 rounded-md font-medium text-amber-900 shadow-2xs">Documento de visão do produto</span>, objetivos e escopo inicial.
+                            </td>
+                            <td class="py-4 px-6 text-stone-600">
+                                <strong>Diretrizes da Rainha:</strong> propósito e destino que a colônia deve alcançar.
+                            </td>
                         </tr>
-                        <tr class="hover:bg-amber-50/50">
-                            <td class="py-4 px-6 font-semibold text-stone-900">2. Exploração e requisitos</td>
-                            <td class="py-4 px-6 text-stone-700">Documento de requisitos, histórias de usuário e critérios de aceitação.</td>
-                            <td class="py-4 px-6 text-stone-600"><strong>Mapa de exploração:</strong> necessidades encontradas pelas Exploradoras.</td>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900 flex items-center gap-2">
+                                <!-- <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span> -->
+                                2. Exploração e levantamento de requisitos
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">
+                                <span class="inline-block bg-white border border-emerald-300/60 px-2.5 py-1 rounded-md font-medium text-emerald-900 shadow-2xs">Documento de requisitos</span>, histórias de usuário e critérios de aceitação.
+                            </td>
+                            <td class="py-4 px-6 text-stone-600">
+                                <strong>Mapa de exploração:</strong> necessidades encontradas pelas Exploradoras.
+                            </td>
                         </tr>
-                        <tr class="hover:bg-amber-50/50">
-                            <td class="py-4 px-6 font-semibold text-stone-900">3. Planejamento e priorização</td>
-                            <td class="py-4 px-6 text-stone-700">Product Backlog priorizado, Sprint Backlog e planejamento da Sprint.</td>
-                            <td class="py-4 px-6 text-stone-600"><strong>Plano de coleta:</strong> organização das tarefas e recursos priorizados.</td>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900 flex items-center gap-2">
+                                <!-- <span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span> -->
+                                3. Planejamento e Priorização
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">
+                                <span class="inline-block bg-white border border-blue-300/60 px-2.5 py-1 rounded-md font-medium text-blue-900 shadow-2xs">Product Backlog priorizado</span>, Sprint Backlog e quadro Kanban.
+                            </td>
+                            <td class="py-4 px-6 text-stone-600">
+                                <strong>Plano de coleta:</strong> organização das tarefas e recursos priorizados.
+                            </td>
                         </tr>
-                        <tr class="hover:bg-amber-50/50">
-                            <td class="py-4 px-6 font-semibold text-stone-900">4. Desenvolvimento</td>
-                            <td class="py-4 px-6 text-stone-700">Código-fonte, funcionalidades implementadas e versões incrementais.</td>
-                            <td class="py-4 px-6 text-stone-600"><strong>Construção do formigueiro:</strong> trabalho das operárias na evolução do ninho.</td>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900 flex items-center gap-2">
+                                <!-- <span class="w-2.5 h-2.5 rounded-full bg-orange-600"></span> -->
+                                4. Desenvolvimento do produto
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">
+                                <span class="inline-block bg-white border border-orange-300/60 px-2.5 py-1 rounded-md font-medium text-orange-900 shadow-2xs">Código-fonte</span>, funcionalidades implementadas e versões incrementais.
+                            </td>
+                            <td class="py-4 px-6 text-stone-600">
+                                <strong>Construção do formigueiro:</strong> trabalho das operárias na evolução do ninho.
+                            </td>
                         </tr>
-                        <tr class="hover:bg-amber-50/50">
-                            <td class="py-4 px-6 font-semibold text-stone-900">5. Testes e validação</td>
-                            <td class="py-4 px-6 text-stone-700">Plano de testes, casos de teste, registros de erros e relatório de testes.</td>
-                            <td class="py-4 px-6 text-stone-600"><strong>Inspeção do formigueiro:</strong> verificação da qualidade e estrutura.</td>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900 flex items-center gap-2">
+                                <!-- <span class="w-2.5 h-2.5 rounded-full bg-purple-600"></span> -->
+                                5. Testes e validação
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">
+                                <span class="inline-block bg-white border border-purple-300/60 px-2.5 py-1 rounded-md font-medium text-purple-900 shadow-2xs">Plano e casos de teste</span>, registros de erros e relatório de QA.
+                            </td>
+                            <td class="py-4 px-6 text-stone-600">
+                                <strong>Inspeção do formigueiro:</strong> verificação da qualidade e estrutura.
+                            </td>
                         </tr>
-                        <tr class="hover:bg-amber-50/50">
-                            <td class="py-4 px-6 font-semibold text-stone-900">6. Integração e implantação</td>
-                            <td class="py-4 px-6 text-stone-700">Código integrado, pipeline de CI/CD, versão implantada e logs de deploy.</td>
-                            <td class="py-4 px-6 text-stone-600"><strong>Proteção e expansão do ninho:</strong> infraestrutura segura e entregas estáveis.</td>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900 flex items-center gap-2">
+                                <!-- <span class="w-2.5 h-2.5 rounded-full bg-teal-600"></span> -->
+                                6. Integração e implantação
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">
+                                <span class="inline-block bg-white border border-teal-300/60 px-2.5 py-1 rounded-md font-medium text-teal-900 shadow-2xs">Pipeline de CI/CD</span>, código integrado, versão implantada e registros de implantação.
+                            </td>
+                            <td class="py-4 px-6 text-stone-600">
+                                <strong>Proteção e expansão do ninho:</strong> infraestrutura segura e entregas estáveis.
+                            </td>
                         </tr>
-                        <tr class="hover:bg-amber-50/50">
-                            <td class="py-4 px-6 font-semibold text-stone-900">7. Avaliação e melhoria</td>
-                            <td class="py-4 px-6 text-stone-700">Relatório de retrospectiva, feedback dos usuários e backlog atualizado.</td>
-                            <td class="py-4 px-6 text-stone-600"><strong>Avaliação da colônia:</strong> análise de resultados para o próximo ciclo.</td>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900 flex items-center gap-2">
+                                <!-- <span class="w-2.5 h-2.5 rounded-full bg-amber-800"></span> -->
+                                7. Avaliação e melhoria contínua
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">
+                                <span class="inline-block bg-white border border-amber-400/60 px-2.5 py-1 rounded-md font-medium text-amber-950 shadow-2xs">Relatório de retrospectiva</span>, feedback e backlog atualizado.
+                            </td>
+                            <td class="py-4 px-6 text-stone-600">
+                                <strong>Avaliação da colônia:</strong> análise de resultados para o próximo ciclo.
+                            </td>
                         </tr>
                     </tbody>
                 </table>
             </div>
         </section>
 
-        <!-- 5. Práticas Ágeis -->
+        <!-- 5 Nova Seção: Descrição Detalhada dos Artefatos -->
+        <section id="detalhes-artefatos" class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-amber-200/60 mt-12">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full border border-amber-200">
+                    Dicionário de Entregáveis
+                </span>
+                <h2 class="text-3xl font-bold text-stone-900 mt-3">Detalhamento dos Artefatos</h2>
+                <p class="text-stone-600 mt-2">Visão aprofundada de cada produto de trabalho gerado ao longo do processo ágil da colônia.</p>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-amber-200/80 shadow-sm">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-amber-900 text-amber-100 text-sm tracking-wide">
+                            <th class="py-4 px-6 font-bold">Artefato</th>
+                            <th class="py-4 px-6 font-bold">Descrição</th>
+                            <th class="py-4 px-6 font-bold">Atividade Relacionada</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-amber-100 text-sm bg-amber-50/20">
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-amber-300/60 px-2.5 py-1 rounded-md font-medium text-amber-900 shadow-2xs">Documento de visão do produto</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Apresenta o propósito, os objetivos e o escopo geral do software.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">1. Definição da visão do produto</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-emerald-300/60 px-2.5 py-1 rounded-md font-medium text-emerald-900 shadow-2xs">Documento de requisitos</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Registra as necessidades e funcionalidades esperadas do sistema.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">2. Exploração e levantamento de requisitos</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-emerald-300/60 px-2.5 py-1 rounded-md font-medium text-emerald-900 shadow-2xs">Histórias de usuário</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Descrevem funcionalidades a partir da perspectiva dos usuários.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">2. Exploração e levantamento de requisitos</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-blue-300/60 px-2.5 py-1 rounded-md font-medium text-blue-900 shadow-2xs">Product Backlog</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Lista todas as funcionalidades, melhorias e correções planejadas para o produto.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">3. Planejamento e Priorização</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-blue-300/60 px-2.5 py-1 rounded-md font-medium text-blue-900 shadow-2xs">Sprint Backlog</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Reúne as atividades selecionadas para o ciclo atual de desenvolvimento.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">3. Planejamento e Priorização</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-orange-300/60 px-2.5 py-1 rounded-md font-medium text-orange-900 shadow-2xs">Código-fonte</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Contém as instruções e implementações que formam o software.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">4. Desenvolvimento do produto</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-purple-300/60 px-2.5 py-1 rounded-md font-medium text-purple-900 shadow-2xs">Plano e casos de teste</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Definem o que será testado e como verificar o funcionamento do sistema.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">5. Testes e validação</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-purple-300/60 px-2.5 py-1 rounded-md font-medium text-purple-900 shadow-2xs">Relatório de testes</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Registra os resultados dos testes e os problemas encontrados.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">5. Testes e validação</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-teal-300/60 px-2.5 py-1 rounded-md font-medium text-teal-900 shadow-2xs">Pipeline de CI/CD</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Automatiza etapas de integração, verificação e implantação do software.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">6. Integração e implantação</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-amber-400/60 px-2.5 py-1 rounded-md font-medium text-amber-950 shadow-2xs">Relatório de retrospectiva</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Registra os pontos positivos, dificuldades e melhorias identificadas pela equipe.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">7. Avaliação e melhoria contínua</td>
+                        </tr>
+                        <tr class="hover:bg-amber-100/50 transition">
+                            <td class="py-4 px-6 font-semibold text-stone-900">
+                                <span class="inline-block bg-white border border-amber-400/60 px-2.5 py-1 rounded-md font-medium text-amber-950 shadow-2xs">Backlog atualizado</span>
+                            </td>
+                            <td class="py-4 px-6 text-stone-700">Contém as novas necessidades, correções e melhorias identificadas durante a avaliação.</td>
+                            <td class="py-4 px-6 text-stone-600 font-medium">7. Avaliação e melhoria contínua</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 6. Práticas Ágeis -->
         <section id="praticas">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <h2 class="text-3xl font-bold text-stone-900">Práticas Ágeis Aplicadas</h2>
