@@ -1,7 +1,7 @@
 # 🐜 O Formigueiro Ágil
 > Especificação do processo simplificado de desenvolvimento de software utilizando a analogia de uma colônia de formigas.
 
-![O Formigueiro Ágil](./image_a603c4.jpg)
+![O Formigueiro Ágil](./Formigueiro-Tryhard.png)
 
 ## 📋 Sobre o Projeto
 Este projeto formaliza um processo de desenvolvimento de software bem definido, estruturando equipes e ciclos ágeis através de papéis biológicos de uma colônia de formigas:
